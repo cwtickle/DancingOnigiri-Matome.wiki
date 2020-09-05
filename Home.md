@@ -1,0 +1,1 @@
+ブラウザ上で稼働するリズムゲーム「Dancing☆Onigiri」（ダンおに・Dan☆Oni）のWikiです。
